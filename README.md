@@ -97,7 +97,7 @@ docs/
 
 ## Technical Decisions
 
-- Keep the app client-only so local files stay in the browser.
+- Keep the app client only so local files stay in the browser.
 - Use SparkJS for compatible Gaussian Splat rendering instead of pretending to implement a splat renderer from scratch.
 - Keep the ordinary PLY fallback separate from splat rendering so the UI can label the mode honestly.
 - Normalize fallback point clouds to make different local files easier to inspect.
@@ -109,7 +109,7 @@ docs/
 - WebXR is not implemented.
 - The project does not include hosted sample datasets.
 - The `.ply` fallback is a point-cloud renderer, not Gaussian Splat rendering.
-- Large files can still be slow or memory-heavy in the browser.
+- Large files can still be slow or memory heavy in the browser.
 - The stats panel is a lightweight runtime indicator, not a benchmark suite.
 - SparkJS compatibility depends on the exact file encoding.
 
@@ -121,7 +121,7 @@ docs/
 - Add better loading progress for large local files.
 - Add persistent viewer presets.
 - Add a dedicated benchmark mode with controlled measurements.
-- Add WebXR only after implementing and testing it properly.
+- Add WebXR after implementing and testing it properly.
 
 ## Screenshots
 
@@ -129,10 +129,4 @@ Screenshots can be added under:
 
 ```text
 docs/screenshots/
-```
-
-Suggested first screenshot:
-
-```text
-docs/screenshots/gaussian-splat-explorer-viewer.png
 ```
